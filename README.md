@@ -23,7 +23,7 @@ Do pathology images, tumour genomics, or both predict microsatellite instability
 <td width="50%" valign="top">
 <a href="https://karmanya-singh30.github.io/agentguard/"><img src="assets/cards/agentguard.jpg" alt="AgentGuard demo site" width="100%"></a>
 <h3>AgentGuard</h3>
-A Claude Code plugin that checks an AI agent's tool calls against plain rules before they run. Once switched on, it can ask you first or refuse. On 800 traces written for the project, the strictest task-scoped policy cut attack success from 1.0 to 0.14, which is a best case. A content-aware layer added nothing measurable, and the README says so. 141 tests.
+A plugin for AI coding agents that checks an AI agent's tool calls against plain rules before they run. Once switched on, it can ask you first or refuse. On 800 traces written for the project, the strictest task-scoped policy cut attack success from 1.0 to 0.14, which is a best case. A content-aware layer added nothing measurable, and the README says so. 141 tests.
 <br><br>
 <a href="https://karmanya-singh30.github.io/agentguard/"><b>Demo</b></a> · <a href="https://github.com/Karmanya-Singh30/agentguard/blob/main/docs/AgentGuard-report.pdf">Report</a> · <a href="https://github.com/Karmanya-Singh30/agentguard">Code</a>
 </td>
